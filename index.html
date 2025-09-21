@@ -1,0 +1,505 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Analyst Skills Checklist</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .progress-container {
+            background: rgba(255,255,255,0.2);
+            border-radius: 10px;
+            padding: 3px;
+            margin-top: 20px;
+        }
+
+        .progress-bar {
+            background: white;
+            height: 30px;
+            border-radius: 8px;
+            width: 0%;
+            transition: width 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: #667eea;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 20px;
+            font-size: 1.1em;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            border-left: 4px solid #667eea;
+        }
+
+        .section h2 {
+            color: #333;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+            display: flex;
+            align-items: center;
+        }
+
+        .section-icon {
+            margin-right: 10px;
+            font-size: 1.2em;
+        }
+
+        .task-item {
+            background: white;
+            padding: 12px 15px;
+            margin: 8px 0;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .task-item:hover {
+            transform: translateX(5px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .task-item.completed {
+            background: #e8f5e9;
+            opacity: 0.8;
+        }
+
+        .task-item input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            margin-right: 15px;
+            cursor: pointer;
+        }
+
+        .task-item label {
+            cursor: pointer;
+            flex: 1;
+            font-size: 1em;
+            color: #333;
+        }
+
+        .task-item.completed label {
+            text-decoration: line-through;
+            color: #666;
+        }
+
+        .reset-btn {
+            background: #ff6b6b;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            margin-top: 20px;
+            transition: background 0.3s ease;
+        }
+
+        .reset-btn:hover {
+            background: #ff5252;
+        }
+
+        .export-btn {
+            background: #4caf50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            margin-top: 20px;
+            margin-left: 10px;
+            transition: background 0.3s ease;
+        }
+
+        .export-btn:hover {
+            background: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>✅ Data Analyst Skills Checklist</h1>
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar">0%</div>
+            </div>
+            <div class="stats">
+                <div>📊 Total Tasks: <span id="totalTasks">0</span></div>
+                <div>✅ Completed: <span id="completedTasks">0</span></div>
+                <div>📋 Remaining: <span id="remainingTasks">0</span></div>
+            </div>
+        </div>
+
+        <div class="content">
+            <!-- Section 1: Core Programming & Querying -->
+            <div class="section">
+                <h2><span class="section-icon">💻</span>1. Core Programming & Querying</h2>
+                <div class="task-item">
+                    <input type="checkbox" id="task1-1">
+                    <label for="task1-1">Learn Python Fundamentals (data types, loops, functions, OOP basics)</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="task1-2">
+                    <label for="task1-2">Master Pandas (dataframes, filtering, grouping, merging, aggregation)</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="task1-3">
+                    <label for="task1-3">Practice NumPy (arrays, vectorization, performance optimization)</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="task1-4">
+                    <label for="task1-4">Learn Matplotlib & Seaborn (data visualization, plots, customization)</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="task1-5">
+                    <label for="task1-5">Get comfortable with Scikit-learn basics (train-test split, model training, metrics)</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="task1-6">
+                    <label for="task1-6">Learn SQL: SELECT, WHERE, JOIN, GROUP BY, HAVING</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="task1-7">
+                    <label for="task1-7">Master SQL: Subqueries, CTEs</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="task1-8">
+                    <label for="task1-8">Learn SQL Window functions (ROW_NUMBER, RANK, PARTITION BY)</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="task1-9">
+                    <label for="task1-9">Practice on MySQL or PostgreSQL</label>
+                </div>
+            </div>
+
+            <!-- Section 2: Data Analysis & Statistics -->
+            <div class="section">
+                <h2><span class="section-icon">📊</span>2. Data Analysis & Statistics</h2>
+                <div class="task-item">
+                    <input type="checkbox" id="task2-1">
+                    <label for="task2-1">Understand EDA workflow (summary statistics, outlier detection, correlation)</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="task2-2">
+                    <label for="task2-2">Learn data cleaning & wrangling (missing values, duplicates, transformations)</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="task2-3">
+                    <label for="task2-3">Study statistical analysis (mean, median, variance, distributions)</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="task2-4">
+                    <label for="task2-4">Learn hypothesis testing & A/B testing (p-value, t-test, chi-square)</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="task2-5">
+                    <label for="task2-5">Get familiar with predictive modeling basics (regression, classification)</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="task2-6">
+                    <label for="task2-6">Learn how to build KPI dashboards and interpret insights</label>
+                </div>
+            </div>
+
+            <!-- Section 3: Business Intelligence Tools -->
+            <div class="section">
+                <h2><span class="section-icon">📈</span>3. Business Intelligence Tools</h2>
+                <div class="task-item">
+                    <input type="checkbox" id="task3-1">
+                    <label for="task3-1">Learn Power BI: Data import, Power Query transformations</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="task3-2">
+                    <label for="task3-2">Master Power BI: Creating measures using DAX</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="task3-3">
+                    <label for="task3-3">Build interactive dashboards in Power BI</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="task3-4">
+                    <label for="task3-4">Learn Excel: Pivot Tables, Power Query</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="task3-5">
+                    <label for="task3-5">Master Excel Lookup functions (VLOOKUP, XLOOKUP)</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="task3-6">
+                    <label for="task3-6">Learn Basic macros and automation in Excel</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="task3-7">
+                    <label for="task3-7">Get a basic understanding of Tableau</label>
+                </div>
+            </div>
+
+            <!-- Section 4: Machine Learning & Modeling -->
+            <div class="section">
+                <h2><span class="section-icon">🤖</span>4. Machine Learning & Modeling</h2>
+                <div class="task-item">
+                    <input type="checkbox" id="task4-1">
+                    <label for="task4-1">Learn feature engineering (scaling, encoding, polynomial features)</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="task4-2">
+                    <label for="task4-2">Understand Linear & Logistic Regression deeply</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="task4-3">
+                    <label for="task4-3">Practice clustering (K-Means, Hierarchical)</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="task4-4">
+                    <label for="task4-4">Learn model evaluation metrics (RMSE, R², accuracy, precision, recall, ROC-AUC)</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="task4-5">
+                    <label for="task4-5">Work on data mining techniques for insight extraction</label>
+                </div>
+            </div>
+
+            <!-- Section 5: Developer Tools & Workflow -->
+            <div class="section">
+                <h2><span class="section-icon">🛠️</span>5. Developer Tools & Workflow</h2>
+                <div class="task-item">
+                    <input type="checkbox" id="task5-1">
+                    <label for="task5-1">Learn Git & GitHub (clone, commit, push, pull, branching)</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="task5-2">
+                    <label for="task5-2">Practice working in Jupyter Notebook & Google Colab</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="task5-3">
+                    <label for="task5-3">Learn to use VS Code effectively (extensions, debugging, virtual environments)</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="task5-4">
+                    <label for="task5-4">Familiarize with Agile methodologies (scrum, sprints)</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="task5-5">
+                    <label for="task5-5">Develop data storytelling & presentation skills</label>
+                </div>
+            </div>
+
+            <!-- Projects Section -->
+            <div class="section">
+                <h2><span class="section-icon">🚀</span>Project Practice Roadmap</h2>
+                <div class="task-item">
+                    <input type="checkbox" id="proj1">
+                    <label for="proj1">Sales Dashboard: Build ETL pipeline using SQL + Pandas</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="proj2">
+                    <label for="proj2">Sales Dashboard: Design multi-page Power BI dashboard with filters</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="proj3">
+                    <label for="proj3">Sales Dashboard: Add calculated KPIs (CLV, monthly revenue trends)</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="proj4">
+                    <label for="proj4">Churn Model: Perform EDA and identify churn drivers</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="proj5">
+                    <label for="proj5">Churn Model: Train logistic regression model, tune hyperparameters</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="proj6">
+                    <label for="proj6">Churn Model: Visualize churn risk segments in Power BI</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="proj7">
+                    <label for="proj7">Housing Price: Preprocess dataset (missing values, one-hot encoding)</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="proj8">
+                    <label for="proj8">Housing Price: Build linear regression model, evaluate with RMSE & R²</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="proj9">
+                    <label for="proj9">Housing Price: Experiment with Random Forest, XGBoost</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="proj10">
+                    <label for="proj10">Job Analyzer: Write BeautifulSoup web scraper for job listings</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="proj11">
+                    <label for="proj11">Job Analyzer: Clean and structure data into CSV</label>
+                </div>
+                <div class="task-item">
+                    <input type="checkbox" id="proj12">
+                    <label for="proj12">Job Analyzer: Build Power BI dashboard to show market trends</label>
+                </div>
+            </div>
+
+            <button class="reset-btn" onclick="resetProgress()">🔄 Reset All Progress</button>
+            <button class="export-btn" onclick="exportProgress()">📥 Export Progress</button>
+        </div>
+    </div>
+
+    <script>
+        // Initialize on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            loadProgress();
+            updateStats();
+            
+            // Add event listeners to all checkboxes
+            const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+            checkboxes.forEach(checkbox => {
+                checkbox.addEventListener('change', function() {
+                    saveProgress();
+                    updateStats();
+                    updateTaskAppearance(this);
+                });
+            });
+            
+            // Update appearance for all tasks based on saved state
+            checkboxes.forEach(checkbox => {
+                updateTaskAppearance(checkbox);
+            });
+        });
+
+        // Save progress to localStorage
+        function saveProgress() {
+            const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+            const progress = {};
+            checkboxes.forEach(checkbox => {
+                progress[checkbox.id] = checkbox.checked;
+            });
+            localStorage.setItem('skillChecklistProgress', JSON.stringify(progress));
+        }
+
+        // Load progress from localStorage
+        function loadProgress() {
+            const saved = localStorage.getItem('skillChecklistProgress');
+            if (saved) {
+                const progress = JSON.parse(saved);
+                Object.keys(progress).forEach(id => {
+                    const checkbox = document.getElementById(id);
+                    if (checkbox) {
+                        checkbox.checked = progress[id];
+                    }
+                });
+            }
+        }
+
+        // Update statistics and progress bar
+        function updateStats() {
+            const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+            const total = checkboxes.length;
+            const completed = document.querySelectorAll('input[type="checkbox"]:checked').length;
+            const remaining = total - completed;
+            const percentage = Math.round((completed / total) * 100);
+
+            document.getElementById('totalTasks').textContent = total;
+            document.getElementById('completedTasks').textContent = completed;
+            document.getElementById('remainingTasks').textContent = remaining;
+            
+            const progressBar = document.getElementById('progressBar');
+            progressBar.style.width = percentage + '%';
+            progressBar.textContent = percentage + '%';
+        }
+
+        // Update task appearance based on checkbox state
+        function updateTaskAppearance(checkbox) {
+            const taskItem = checkbox.parentElement;
+            if (checkbox.checked) {
+                taskItem.classList.add('completed');
+            } else {
+                taskItem.classList.remove('completed');
+            }
+        }
+
+        // Reset all progress
+        function resetProgress() {
+            if (confirm('Are you sure you want to reset all progress? This cannot be undone.')) {
+                localStorage.removeItem('skillChecklistProgress');
+                const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+                checkboxes.forEach(checkbox => {
+                    checkbox.checked = false;
+                    updateTaskAppearance(checkbox);
+                });
+                updateStats();
+            }
+        }
+
+        // Export progress as JSON
+        function exportProgress() {
+            const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+            const progress = [];
+            checkboxes.forEach(checkbox => {
+                const label = checkbox.nextElementSibling.textContent;
+                progress.push({
+                    task: label,
+                    completed: checkbox.checked
+                });
+            });
+            
+            const dataStr = JSON.stringify(progress, null, 2);
+            const dataUri = 'data:application/json;charset=utf-8,'+ encodeURIComponent(dataStr);
+            
+            const exportFileDefaultName = 'skill-progress-' + new Date().toISOString().slice(0,10) + '.json';
+            
+            const linkElement = document.createElement('a');
+            linkElement.setAttribute('href', dataUri);
+            linkElement.setAttribute('download', exportFileDefaultName);
+            linkElement.click();
+        }
+    </script>
+</body>
+</html>
